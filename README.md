@@ -76,11 +76,7 @@ Building solutions, learning continuously and turning ideas into software.
 
 ## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img src="https://raw.githubusercontent.com/CVeremachi/CVeremachi/main/github-metrics.svg" width="100%">
-
-\</div>
+github-metrics.svg
 
 ---
 
