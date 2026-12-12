@@ -78,7 +78,7 @@ Building solutions, learning continuously and turning ideas into software.
 
 \<div align="center">
 
-\<img width="95%" src="[https://raw.githubusercontent.com/CVeremachi/CVeremachi/main/github-metrics.svg](https://raw.githubusercontent.com/CVeremachi/CVeremachi/main/github-metrics.svg)" alt="GitHub Metrics" />
+\<img src="https://raw.githubusercontent.com/CVeremachi/CVeremachi/main/github-metrics.svg" width="100%">
 
 \</div>
 
