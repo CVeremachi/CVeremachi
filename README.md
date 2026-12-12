@@ -62,15 +62,29 @@ Building solutions, learning continuously and turning ideas into software.
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=CVeremachi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=CVeremachi\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+## 📊 GitHub Analytics
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CVeremachi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=CVeremachi\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<p align="center">
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=CVeremachi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub Stats"
+  />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=CVeremachi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+  />
+</p>
 
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=CVeremachi&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=CVeremachi\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+<p align="center">
+  <img
+    width="95%"
+    src="https://streak-stats.demolab.com/?user=CVeremachi&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
 
 ---
 
