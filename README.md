@@ -1,6 +1,5 @@
 
-
-\<div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Cléber Amós Veremachi
 
@@ -8,10 +7,8 @@
 
 Building solutions, learning continuously and turning ideas into software.
 
-\
+</div>
 
-
-\</div>
 
 ---
 
