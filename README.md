@@ -27,25 +27,29 @@ Building solutions, learning continuously and turning ideas into software.
 
 ---
 
+
 ## 🛠️ Tech Stack
 
-### Backend Development
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java" />
+</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,laravel,java](https://skillicons.dev/icons?i=php,laravel,java)" /> \</p>
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular" />
+</p>
 
-### Frontend Development
+### 📱 Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,flutter" />
+</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,angular](https://skillicons.dev/icons?i=html,css,js,ts,angular)" /> \</p>
+### 🗄️ Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,docker,vscode" />
+</p>
 
-### Mobile Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=dart,flutter](https://skillicons.dev/icons?i=dart,flutter)" />
-\</p>
-
-### Database & Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,docker,vscode](https://skillicons.dev/icons?i=mysql,git,github,docker,vscode)" /> \</p>
 
 ---
 
@@ -100,14 +104,27 @@ Building solutions, learning continuously and turning ideas into software.
 
 ---
 
+
 ## 🤝 Let's Connect
 
-I'm always interested in collaborating on software projects, exchanging knowledge and exploring new technologies.
+<p align="center">
+  I'm always interested in collaborating on software projects,
+  exchanging knowledge and exploring new technologies.
+</p>
 
-\<div align="center">
+<p align="center">
+  <a href="https://github.com/CVeremachi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
+<div align="center">
 
+### 💡 "Great software is built through continuous learning, collaboration and consistency."
 
-**"Great software is built through continuous learning, collaboration and consistency."**
+**Thanks for visiting my profile!**
 
-\</div>
+</div>
