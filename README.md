@@ -116,7 +116,7 @@ Building solutions, learning continuously and turning ideas into software.
   <a href="https://github.com/CVeremachi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/cleber-am%C3%B3s-veremachi-2321a9185/)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
